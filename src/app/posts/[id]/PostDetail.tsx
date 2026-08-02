@@ -2,6 +2,7 @@ import { getPost } from '@/actions/post';
 import DeletePostButton from './DeletePostButton';
 import { log } from 'node:console';
 import { verifySession } from '@/utils/session';
+import { notFound } from 'next/navigation';
 
 export default async function PostDetail({
   params,

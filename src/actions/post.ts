@@ -9,8 +9,8 @@ import { User } from '@/entities/User';
 
 
 export async function createPost(formData: FormData) {
-    const title = formData.get('title') as String;
-    const content = formData.get('content') as String;
+    const title = formData.get('title') as string;
+    const content = formData.get('content') as string;
 
     if(!title || !content){
         return { error: 'タイトルと本文を入力してください'}

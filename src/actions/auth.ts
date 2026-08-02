@@ -45,8 +45,8 @@ export async function signup(formData: FormData) {
 }
 
 export async function login(formData: FormData) {
-    const email = formData.get('email') as String;
-    const password = formData.get('password') as String;
+    const email = formData.get('email') as string;
+    const password = formData.get('password') as string;
 
   try {
     const userRepository = await getRepository(User);

@@ -21,7 +21,7 @@ export default async function PostList() {
               <Link href={`/posts/${post.id}`}>{post.title}</Link>
             </h3>
             <p className='post-meta'>
-              投稿者: {post.user.userName} | 作成日:{new Date(post.createdAt.toLocaleDateString)}
+              投稿者: {post.user.userName} | 作成日:{post.createdAt.toLocaleDateString('ja-JP')}
             </p>
             <p className='post-content'>{post.content}</p>
           </div>
