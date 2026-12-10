@@ -1,37 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Learning
 
-## Getting Started
+Next.jsの学習を目的として作成したリポジトリです。
 
-First, run the development server:
+Next.jsの基本的な機能やApp Routerの仕組みを理解しながら、実際に手を動かして開発に取り組んでいます。
+
+## 使用技術
+
+| 技術 | 用途 |
+|---|---|
+| Next.js | フロントエンド開発 |
+| React | UI構築 |
+| TypeScript | 型安全な開発 |
+
+## 学習内容
+
+- Next.jsのApp Router
+- Server Components / Client Components
+- ページルーティング
+- コンポーネント設計
+- データ取得・表示
+- TypeScriptによる型定義
+
+## 環境構築
+
+### 1. パッケージをインストール
+
+```bash
+npm install
+```
+
+### 2. 開発サーバーを起動
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで http://localhost:3000 にアクセスします。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 起動コマンド
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev    # 開発サーバー起動
+npm run build  # ビルド
+npm run start  # 本番モードで起動
+npm run lint   # Lint
+```
 
-## Learn More
+## 目的
 
-To learn more about Next.js, take a look at the following resources:
+Next.jsを用いた開発経験を積み、ReactやTypeScriptの理解を深めることを目的としています。
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# bbs_app
+学習した内容を実際の実装に落とし込みながら、継続的に機能追加・改善を行っていきます。
