@@ -1,4 +1,4 @@
-# Next.js Learning
+# bbs_app
 
 Next.jsの学習を目的として作成したリポジトリです。
 
